@@ -100,10 +100,10 @@
       "series_url": "https://cimanow.cc/category/%d9%85%d8%b3%d9%84%d8%b3%d9%84%d8%a7%d8%aa-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/"
     },
     "test": { 
-      "base_url": "https://ak.sv/",
-      "movie_url": "https://ak.sv/movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0",
-      "series_url": "https://ak.sv/series?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
+      "base_url": "https://akwam.ss/",
+      "movie_url": "https://akwam.ss/movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0",
+      "series_url": "https://akwam.ss/series?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
     }
   },
-  "last_updated": "2025-11-1"
+  "last_updated": "2026-12-10"
 }
