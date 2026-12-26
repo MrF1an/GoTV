@@ -101,8 +101,8 @@
     },
     "test": { 
       "base_url": "https://akwam.ss/",
-      "movie_url": "https://akwam.ss/movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0",
-      "series_url": "https://akwam.ss/series?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
+      "movie_url": "movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0",
+      "series_url": "series?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
     }
   },
   "last_updated": "2026-12-10"
