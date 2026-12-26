@@ -179,13 +179,13 @@
       ]
     },
     "test": {
-      "base_url": "https://akwam.ss/",
-      "movie_urls": [
-        {
-          "title": "الرئيسية",
-          "url": "movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
-        }
-      ],
+        "base_url": "https://akwam.ss/",
+  "movie_urls": [
+    {"title": "الرئيسية", "url": "movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"},
+    {"title": "أكشن", "url": "movies?section=0&category=1&rating=0&year=0&language=1&formats=0&quality=0"},
+    {"title": "دراما", "url": "movies?section=0&category=2&rating=0&year=0&language=1&formats=0&quality=0"},
+    {"title": "كوميدي", "url": "movies?section=0&category=3&rating=0&year=0&language=1&formats=0&quality=0"}
+  ],
       "series_urls": [
         {
           "title": "الرئيسية",
