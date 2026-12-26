@@ -60,44 +60,44 @@
       
     ],
     "akwam": { 
-      "base_url": "https://akwam.ss",
-      "movie_url": "/movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0",
-      "series_url": "/series?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
+      "base_url": "https://akwam.ss/",
+      "movie_url": "movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0",
+      "series_url": "series?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
     },
      "arabseed": { 
-      "base_url": "https://a.asd.homes/main0/",
-      "movie_url": "https://a.asd.homes/category/arabic-movies-6/",
-      "series_url": "https://a.asd.homes/category/arabic-series-3/"
+      "base_url": "https://a.asd.homes/",
+      "movie_url": "category/arabic-movies-6/",
+      "series_url": "category/arabic-series-3/"
     },
     "faselhd": { 
       "base_url": "https://web33012x.faselhdx.top/",
-      "movie_url": "https://web33012x.faselhdx.top/asian-movies",
-      "series_url": "https://web33012x.faselhdx.top/asian-series"
+      "movie_url": "asian-movies",
+      "series_url": "asian-series"
     },
      "wecima": { 
       "base_url": "https://wecima.ac/",
-      "movie_url": "https://wecima.ac/category/arabic-movies",
-      "series_url": "https://wecima.ac/category/arabic-series"
+      "movie_url": "category/arabic-movies",
+      "series_url": "category/arabic-series"
     },
      "cimaleek": { 
       "base_url": "https://m.cimaleek.to/",
-      "movie_url": "https://m.cimaleek.to/category/asian-aflam/",
-      "series_url": "https://m.cimaleek.to/category/asian-series/"
+      "movie_url": "category/asian-aflam/",
+      "series_url": "category/asian-series/"
     },
      "cima4u": { 
       "base_url": "https://n.cima4u.shop/",
-      "movie_url": "https://n.cima4u.shop/category/arabic-movies-3/",
-      "series_url": "https://n.cima4u.shop/latest-series/"
+      "movie_url": "category/arabic-movies-3/",
+      "series_url": "latest-series/"
     },
         "ciimaclub": { 
       "base_url": "https://ciimaclub.club/",
-      "movie_url": "https://ciimaclub.club/category/%d8%a7%d9%81%d9%84%d8%a7%d9%85-%d8%b9%d8%b1%d8%a8%d9%8a/",
-      "series_url": "https://ciimaclub.club/category/%d9%85%d8%b3%d9%84%d8%b3%d9%84%d8%a7%d8%aa-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/"
+      "movie_url": "category/%d8%a7%d9%81%d9%84%d8%a7%d9%85-%d8%b9%d8%b1%d8%a8%d9%8a/",
+      "series_url": "category/%d9%85%d8%b3%d9%84%d8%b3%d9%84%d8%a7%d8%aa-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/"
     },
      "cimanow": { 
-      "base_url": "https://cimanow.cc/home/",
-      "movie_url": "https://cimanow.cc/category/%d8%a7%d9%81%d9%84%d8%a7%d9%85-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/",
-      "series_url": "https://cimanow.cc/category/%d9%85%d8%b3%d9%84%d8%b3%d9%84%d8%a7%d8%aa-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/"
+      "base_url": "https://cimanow.cc/",
+      "movie_url": "category/%d8%a7%d9%81%d9%84%d8%a7%d9%85-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/",
+      "series_url": "category/%d9%85%d8%b3%d9%84%d8%b3%d9%84%d8%a7%d8%aa-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/"
     },
     "test": { 
       "base_url": "https://akwam.ss/",
