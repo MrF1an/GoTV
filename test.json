@@ -11,7 +11,7 @@
       },
       {
         "id": 2,
-        "title_ar": "عرب سيد",
+        "title_ar": "ماي سيد",
         "key": "arabseed",
         "endpoint": "/action-movies"
       },
@@ -86,17 +86,17 @@
       ]
     },
     "arabseed": {
-      "base_url": "https://a.asd.homes/",
+      "base_url": "https://myseed.sbs/",
       "movie_urls": [
         {
           "title": "الرئيسية",
-          "url": "category/arabic-movies-6/"
+          "url": "category/arabic-movies/"
         }
       ],
       "series_urls": [
         {
           "title": "الرئيسية",
-          "url": "category/arabic-series-3/"
+          "url": "category/arabic-series/"
         }
       ]
     },
@@ -104,7 +104,7 @@
       "base_url": "https://web33012x.faselhdx.top/",
       "movie_urls": [
         {
-          "title": "الرئيسية",
+          "title": "آسيوي",
           "url": "asian-movies"
         }
       ],
