@@ -191,29 +191,25 @@
       ]
     },
     "test": {
-      "base_url": "https://akwam.ss/",
+      "base_url": "https://m.cimaleek.pw/",
       "movie_urls": [
         {
-          "title": "عربي",
-          "url": "movies?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
+          "title": "آسيوي",
+          "url": "category/asian-aflam/"
         },
         {
-          "title": "عائلي",
-          "url": "movies?section=0&category=33&rating=0&year=0&language=1&formats=0&quality=0"
-        },
-        {
-          "title": "انمي",
-          "url": "movies?section=0&category=30&rating=0&year=0&language=1&formats=0&quality=0"
+          "title": "كرتون",
+          "url": "category/cartoon-movies/"
         }
       ],
       "series_urls": [
         {
-          "title": "عربي",
-          "url": "series?section=0&category=0&rating=0&year=0&language=1&formats=0&quality=0"
+          "title": "آسيوي",
+          "url": "category/asian-series/"
         },
         {
-          "title": "رمضان",
-          "url": "series?section=0&category=87&rating=0&year=0&language=0&formats=0&quality=0"
+          "title": "انمي",
+          "url": "category/anime-series/"
         }
       ]
     }
