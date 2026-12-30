@@ -191,25 +191,25 @@
       ]
     },
     "test": {
-      "base_url": "https://www.faselhd.cc/",
+      "base_url": "https://brstej.com/",
       "movie_urls": [
         {
-          "title": "آسيوي",
-          "url": "asian-movies"
+          "title": "عربي",
+          "url": "cat03.php?cat=aflam02-2024"
         },
         {
           "title": "انمي",
-          "url": "anime-movies"
+          "url": "cat03.php?cat=anime1"
         }
       ],
       "series_urls": [
         {
           "title": "المسلسلات",
-          "url": "series"
+          "url": "cat03.php?cat=prss7-2025&type=series"
         },
         {
-          "title": "انمي",
-          "url": "anime"
+          "title": "برامج",
+          "url": "cat03.php?cat=tv4-2024&type=series"
         }
       ]
     }
