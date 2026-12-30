@@ -191,25 +191,25 @@
       ]
     },
     "test": {
-      "base_url": "https://m.cimaleek.pw/",
+      "base_url": "https://www.faselhd.cc/",
       "movie_urls": [
         {
           "title": "آسيوي",
-          "url": "category/asian-aflam/"
+          "url": "asian-movies"
         },
         {
-          "title": "كرتون",
-          "url": "category/cartoon-movies/"
+          "title": "انمي",
+          "url": "anime-movies"
         }
       ],
       "series_urls": [
         {
-          "title": "آسيوي",
-          "url": "category/asian-series/"
+          "title": "المسلسلات",
+          "url": "series"
         },
         {
           "title": "انمي",
-          "url": "category/anime-series/"
+          "url": "anime"
         }
       ]
     }
