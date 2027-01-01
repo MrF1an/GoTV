@@ -23,8 +23,8 @@
       },
       {
         "id": 4,
-        "title_ar": "وي سيما",
-        "key": "wecima",
+        "title_ar": "برستيج",
+        "key": "prestige",
         "endpoint": "/action-movies"
       },
       {
@@ -51,8 +51,14 @@
         "key": "cimanow",
         "endpoint": "/documentaries"
       },
-      {
+       {
         "id": 9,
+        "title_ar": "وي سيما",
+        "key": "wecima",
+        "endpoint": "/action-movies"
+      },
+      {
+        "id": 10,
         "title_ar": "TEST",
         "key": "test",
         "endpoint": "/documentaries"
@@ -115,18 +121,26 @@
         }
       ]
     },
-    "wecima": {
-      "base_url": "https://wecima.ac/",
+    "prestige": {
+      "base_url": "https://brstej.com/",
       "movie_urls": [
         {
-          "title": "الرئيسية",
-          "url": "category/arabic-movies"
+          "title": "عربي",
+          "url": "cat03.php?cat=aflam02-2024"
+        },
+        {
+          "title": "انمي",
+          "url": "cat03.php?cat=anime1"
         }
       ],
       "series_urls": [
         {
-          "title": "الرئيسية",
-          "url": "category/arabic-series"
+          "title": "المسلسلات",
+          "url": "cat03.php?cat=prss7-2025&type=series"
+        },
+        {
+          "title": "برامج",
+          "url": "cat03.php?cat=tv4-2024&type=series"
         }
       ]
     },
@@ -187,6 +201,21 @@
         {
           "title": "الرئيسية",
           "url": "category/مسلسلات-عربية/"
+        }
+      ]
+    },
+    "wecima": {
+      "base_url": "https://wecima.ac/",
+      "movie_urls": [
+        {
+          "title": "الرئيسية",
+          "url": "category/arabic-movies"
+        }
+      ],
+      "series_urls": [
+        {
+          "title": "الرئيسية",
+          "url": "category/arabic-series"
         }
       ]
     },
